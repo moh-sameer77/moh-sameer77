@@ -2,7 +2,7 @@
 
 I build and support backend integrations at Zain Jordan. My day-to-day work is mostly C#/.NET, APIs, Kafka, and figuring out what happened when a workflow fails in production.
 
-I also build Python prototypes for engineering problems I run into at work, including searching technical documentation with retrieval-augmented generation (RAG) and using the Model Context Protocol (MCP) to make diagnostic context easier to find. I'm pursuing an MSc in Data Science at Princess Sumaya University for Technology.
+I also build Python projects for engineering problems I run into at work, including searching technical documentation with (RAG) and using (MCP) to make diagnostic context easier to find. I'm pursuing an MSc in Data Science at Princess Sumaya University for Technology.
 
 ### Selected public work
 
