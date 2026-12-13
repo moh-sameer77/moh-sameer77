@@ -7,7 +7,7 @@ I also build Python prototypes for engineering problems I run into at work, incl
 ### Selected public work
 
 - [FactChecker](https://github.com/moh-sameer77/factchecker-demo): an offline evidence-checking demo with source citations and explicit supported, contradicted, and insufficient-evidence results.
-- [Smoking Detection event pipeline](https://github.com/moh-sameer77/smoking-detection-demo): replays simulated predictions to demonstrate alert filtering, deduplication, and cooldowns. No camera or vision model.
+- [Smoking Vision Review](https://github.com/moh-sameer77/smoking-vision-review): runs a pinned ViT image classifier locally on photos and recorded clips, then queues repeated high-scoring frames for human review. No stored footage.
 - [GovBot: source-grounded Q&A](https://github.com/moh-sameer77/govbot-rag-demo): an offline Python demo with fictional municipal guides. It cites the exact passage behind each answer and declines unsupported questions. This is a retrieval baseline for RAG. [Related Flutter prototype](https://github.com/InnovateTech-Solutions/GovBot).
 - [ARIMA Prediction API](https://github.com/InnovateTech-Solutions/ARIMA-Prediction-API): an API for experimenting with ARIMA time-series forecasts, under InnovateTech Solutions.
 - [Modular Commerce](https://github.com/moh-sameer77/modular_commerce): a multilingual, mobile-first commerce platform foundation for Jordan, with shared UI, configuration, and localization packages.
