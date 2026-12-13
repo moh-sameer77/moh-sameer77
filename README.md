@@ -13,7 +13,7 @@ I also build Python prototypes for engineering problems I run into at work, incl
 - [Modular Commerce](https://github.com/moh-sameer77/modular_commerce): a multilingual, mobile-first commerce platform foundation for Jordan, with shared UI, configuration, and localization packages.
 - [University of Petra Virtual Assistant](https://github.com/moh-sameer77/UOP-VA-BACKEND): the Java backend for a university virtual assistant project, with a separate [Flutter client](https://github.com/moh-sameer77/UOP-VAS).
 
-[Organization project directory](https://github.com/moh-sameer77/organization-projects): all 11 public InnovateTech projects, grouped by project type.
+[Organization project directory](https://github.com/moh-sameer77/organization-projects): project links and case studies from InnovateTech Solutions and Forbidden Squad.
 
 My public repositories are a sample of my work. Employer code and internal tools aren't published here.
 
